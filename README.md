@@ -160,55 +160,9 @@ Both will run in parallel on different ports:
 - React UI: http://localhost:5173/
 - Next.js App: http://localhost:3000/
 
-## 🌐 Deployment to Vercel
 
-### Step 1: Push Code to GitHub (Already Done!)
 
-Your code is already pushed to: https://github.com/NotFound77/AI_interface
 
-### Step 2: Deploy to Vercel
-
-1. **Open Vercel**: Go to [vercel.com](https://vercel.com)
-2. **Sign In**: Click "Sign In" and choose "Continue with GitHub"
-3. **Import Project**: 
-   - Click "Add New" → "Project"
-   - Select "Import Git Repository"
-   - Find and select "AI_interface" repository
-4. **Configure Project**:
-   - Set **Root Directory** to `next-app`
-   - Keep default build settings (Vercel auto-detects Next.js)
-   - Click "Deploy"
-
-### Step 3: Monitor Deployment
-
-- Vercel will build and deploy automatically
-- You'll get a URL like: `https://your-project.vercel.app`
-- Every push to `main` branch triggers automatic redeploy
-
-### Environment Variables (if needed)
-
-If your app needs environment variables:
-
-1. Go to your Vercel project settings
-2. Click "Environment Variables"
-3. Add your variables (e.g., API keys)
-4. Redeploy
-
-Example `.env.example` file to create for reference:
-```
-NEXT_PUBLIC_API_URL=https://api.example.com
-```
-
-## 🏗️ Build & Production
-
-### Build React UI for Production
-
-```bash
-cd ai_ui
-npm run build
-```
-
-Output is generated in `ai_ui/dist/` directory - ready for static hosting.
 
 ### Build Next.js App for Production
 
